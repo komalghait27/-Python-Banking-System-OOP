@@ -31,7 +31,10 @@ class BankAccount:
 
 account1 = BankAccount("Komal", 1001, 5000)
 
+account1 = BankAccount("Komal", 1001, 5000)
+
 account1.display_details()
 account1.deposit(2000)
 account1.withdraw(1000)
 account1.display_details()
+account1.transaction_history()
