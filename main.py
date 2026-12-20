@@ -34,10 +34,22 @@ def get_balance(self):
         else:
             print("Insufficient balance!")
 
+class SavingsAccount(BankAccount):
+    def __init__(self, account_holder, account_number, balance, interest_rate):
+        super().__init__(account_holder, account_number, balance)
+        self.interest_rate = interest_rate
 
+    def display_interest_rate(self):
+        print("Interest Rate:", self.interest_rate, "%")
+        
 account1 = BankAccount("Komal", 1001, 5000)
 
 account1 = BankAccount("Komal", 1001, 5000)
+savings = SavingsAccount("Komal", 1002, 10000, 5)
+
+savings.display_details()
+savings.display_interest_rate()
+savings.deposit(2000)
 
 account1.display_details()
 account1.deposit(2000)
