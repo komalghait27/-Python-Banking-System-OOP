@@ -4,6 +4,9 @@ class BankAccount:
         self.account_number = account_number
        self.__balance = balance
         self.transactions = []
+
+    def account_type(self):
+        print("General Bank Account")
  
 
 def get_balance(self):
@@ -41,6 +44,9 @@ class SavingsAccount(BankAccount):
 
     def display_interest_rate(self):
         print("Interest Rate:", self.interest_rate, "%")
+
+    def account_type(self):
+        print("Savings Account")
         
 account1 = BankAccount("Komal", 1001, 5000)
 
@@ -56,3 +62,5 @@ account1.deposit(2000)
 account1.withdraw(1000)
 account1.display_details()
 account1.transaction_history()
+account1.account_type()
+savings.account_type()
