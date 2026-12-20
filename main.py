@@ -1,4 +1,10 @@
-class BankAccount:
+from abc import ABC, abstractmethod
+class Account(ABC):
+
+    @abstractmethod
+    def account_type(self):
+        pass
+class BankAccount(Account):
     def __init__(self, account_holder, account_number, balance):
         self.account_holder = account_holder
         self.account_number = account_number
